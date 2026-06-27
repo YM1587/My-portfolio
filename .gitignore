@@ -70,3 +70,5 @@ server.log
 # Prisma local database
 prisma/*.db
 prisma/*.db-journal
+# gh CLI binary (downloaded for auth, not part of project)
+/gh

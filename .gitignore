@@ -58,6 +58,7 @@ server.log
 /upload/
 /tool-results/
 /site-research/
+/scripts/
 /screenshot-*.png
 /source-*.md
 /worklog.md
